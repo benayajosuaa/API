@@ -21,7 +21,7 @@ manusia jika ingin melakukan “request” atau meminta sesuatu, pasti memiliki 
 dalam konsep request terdapat beberapa bagian yang perlu diketahui yang biasanya dipakai dalam suatu program
 
 ```latex
-**Request**
+Request
 ├── Method
 ├── URL
 ├── Header
