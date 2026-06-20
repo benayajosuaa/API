@@ -35,7 +35,7 @@ maka dari itu, dari empat element yang terdapat di request diatas akan dijelaska
     method adalah jenis aksi yang client inginkan, umumnya ada beberapa method yang umum digunakan seperti **`GET`**, **`POST`**, **`PUT`**, dan **`DELETE`** , empat method diatas biasanya sering terlibat terkhususnya dalam logic operation CRUD (Create, Read, Update, Delete) dalam suatu program
     
     ```latex
-    **Penjelasan Sederhana Method Request**
+    Penjelasan Sederhana Method Request
     GET     → ambil data
     POST    → buat data
     PUT     → ubah data
@@ -47,7 +47,7 @@ maka dari itu, dari empat element yang terdapat di request diatas akan dijelaska
     URL dalam request adalah suatu keterangan yang menjelaskan resource yang ingin diakses
     
     ```latex
-    **Penjelasan Sederhana Method Request**
+    Penjelasan Sederhana Method Request
     - /users
     - kamar320.com/products
     - manten.id/packages
@@ -76,7 +76,7 @@ maka dari itu, dari empat element yang terdapat di request diatas akan dijelaska
 secara konsep, response memiliki tiga isi utama yang menjadikan acuan client dalam melihat tanggapan atas requestnnya
 
 ```latex
-**Response**
+Response
 ├── Status Code
 ├── Header
 └── Body
